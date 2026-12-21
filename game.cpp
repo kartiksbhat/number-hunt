@@ -1,4 +1,4 @@
-// game.cpp: Number Hunt's code. Work through the TODOs in order: build check after each one and run it.
+
 #include "game.hpp"
 
 #include <algorithm>
