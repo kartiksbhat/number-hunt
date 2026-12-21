@@ -1,0 +1,18 @@
+# The programs you build: anyone can build them again from the source files
+/number-hunt
+/check
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+a.out
+
+# Files the check program makes while it runs
+check-temp-*
+
+# Editor and system files
+.DS_Store
+Thumbs.db
+.vscode/
+.vs/
